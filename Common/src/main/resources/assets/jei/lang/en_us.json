@@ -1,5 +1,5 @@
 {
-  "_comment": "Tooltips",
+  "_comment": "Debug (for a debug mode, do not need translation)",
   "jei.tooltip.config": "JEI Config",
   "jei.tooltip.config.open.quick": "Click for the JEI Quick Config Menu.",
   "jei.tooltip.config.open.full": "Click again to open the config screen.",
@@ -54,23 +54,18 @@
   "jei.tooltip.recipe.sort.bookmarks.first.disabled": "Show bookmarked recipes first (disabled).",
   "jei.tooltip.recipe.sort.craftable.first.enabled": "Show craftable recipes first (enabled).",
   "jei.tooltip.recipe.sort.craftable.first.disabled": "Show craftable recipes first (disabled).",
-
-  "_comment": "Error Tooltips",
   "jei.tooltip.error.recipe.transfer.missing": "Missing Items",
   "jei.tooltip.error.recipe.transfer.inventory.full": "Inventory is too full.",
   "jei.tooltip.error.recipe.transfer.no.server": "The server must have JEI installed.",
   "jei.tooltip.error.recipe.transfer.too.large.player.inventory": "Recipe is too large to craft in the 2x2 player crafting grid.",
   "jei.tooltip.error.crash": "This ingredient crashed when getting its tooltip. Please see the client logs for details.",
   "jei.tooltip.error.render.crash": "This ingredient crashed when being rendered. Please see the client logs for details.",
-
-  "_comment": "Error Messages",
   "jei.chat.error.no.cheat.permission.1": "You do not have permission to use JEI's cheat mode.",
   "jei.chat.error.no.cheat.permission.disabled": "On this server, it is disabled for all players.",
   "jei.chat.error.no.cheat.permission.enabled": "On this server, only the following types of players can use it:",
   "jei.chat.error.no.cheat.permission.creative": "players who are in the creative mode",
   "jei.chat.error.no.cheat.permission.op": "players who have an operator status (/op)",
   "jei.chat.error.no.cheat.permission.give": "players who can use the \"/give\" command",
-  "_comment": "Key Bindings",
   "jei.key.category.overlays": "JEI (Overlays)",
   "key.jei.toggleOverlay": "Show/Hide JEI Overlays",
   "key.jei.toggleOverlay.description": "Show or hide the ingredient and bookmark overlays.",
@@ -87,7 +82,6 @@
   "key.jei.toggleBookmarkOverlay": "Show/Hide Bookmarked Ingredients",
   "key.jei.toggleBookmarkOverlay.description": "Show or hide the bookmarked ingredients overlay.",
   "key.jei.toggleBookmarkOverlay.context": "a GUI is open",
-
   "jei.key.category.recipe.gui": "JEI (Recipes)",
   "key.jei.recipeBack": "Previous Recipe",
   "key.jei.recipeBack.description": "Go back to the previous recipe lookup.",
@@ -111,7 +105,6 @@
   "key.jei.closeRecipeGui": "Close Recipes GUI",
   "key.jei.closeRecipeGui.description": "Close the recipe display and return to the previous screen.",
   "key.jei.closeRecipeGui.context": "a GUI is open",
-
   "jei.key.category.cheat.mode": "JEI (Cheat Mode)",
   "key.jei.toggleCheatMode": "Toggle Cheat Mode",
   "key.jei.toggleCheatMode.description": "Turn cheat mode on or off.",
@@ -151,7 +144,6 @@
   "key.jei.toggleWildcardHideIngredient": "Hide Ingredient (With Wildcard)",
   "key.jei.toggleWildcardHideIngredient.description": "Hide or unhide matching variants of that ingredient.",
   "key.jei.toggleWildcardHideIngredient.context": "hovering over an ingredient",
-
   "jei.key.category.mouse.hover": "JEI (Hovering With Mouse)",
   "key.jei.bookmark": "Add/Remove Bookmark",
   "key.jei.bookmark.description": "Add or remove a bookmark for the hovered ingredient.",
@@ -184,7 +176,6 @@
   "key.jei.quickMove.description": "Move the hovered ghost ingredient into the focused slot when supported.",
   "key.jei.quickMove.context": "hovering over JEI with the mouse",
   "key.jei.shareToChat": "Share Item to Chat",
-
   "jei.key.category.search": "JEI (Search Filter)",
   "key.jei.clearSearchBar": "Clear Search Filter",
   "key.jei.clearSearchBar.description": "Clear the search text.",
@@ -195,13 +186,10 @@
   "key.jei.nextSearch": "Next Search",
   "key.jei.nextSearch.description": "Restore the next search text after going back through search history.",
   "key.jei.nextSearch.context": "the JEI search field is focused",
-
   "jei.key.category.dev.tools": "JEI (Dev Tools)",
   "key.jei.copy.recipe.id": "Copy Recipe ID to Clipboard",
   "key.jei.copy.recipe.id.description": "Copy the current recipe ID to the clipboard.",
   "key.jei.copy.recipe.id.context": "a GUI is open",
-
-  "_comment": "Config",
   "jei.config": "JEI Config",
   "jei.config.client.ingredientList.overlaysEnabled": "Show JEI Overlays",
   "jei.config.client.ingredientList.overlaysEnabled.description": "Show or hide the ingredient and bookmark overlays. This preference is saved across game launches.",
@@ -219,7 +207,6 @@
   "jei.config.client.advanced.editModeEnabled.description": "Turn ingredient hiding mode on or off for the current session. This value is not saved to the configuration file.",
   "jei.config.client.advanced.editModeEnabled.value.true.description": "Allow ingredients to be hidden or unhidden from JEI.",
   "jei.config.client.advanced.editModeEnabled.value.false.description": "Use ingredients normally without hiding or unhiding them.",
-
   "jei.config.client.appearance": "Interface",
   "jei.config.client.appearance.description": "Options for JEI layout and screen behavior.",
   "jei.config.client.search.centerSearch.standard": "Bottom Right",
@@ -241,7 +228,6 @@
   "jei.config.client.search.centerSearch.description": "Choose where the JEI search bar appears.",
   "jei.config.client.recipes.recipeGuiHeight": "Maximum Recipe Screen Height",
   "jei.config.client.recipes.recipeGuiHeight.description": "Limit how tall the recipe screen can grow.",
-
   "jei.config.client.cheating": "Cheats",
   "jei.config.client.cheating.description": "Options for giving ingredients from JEI in cheat mode.",
   "jei.config.client.cheating.giveMode": "Cheated Ingredient Destination",
@@ -256,14 +242,12 @@
   "jei.config.client.cheating.showHiddenIngredients.description": "Show ingredients that normally do not appear in the creative inventory.",
   "jei.config.client.cheating.showHiddenIngredients.value.true.description": "Show ingredients that are hidden from the creative inventory.",
   "jei.config.client.cheating.showHiddenIngredients.value.false.description": "Hide ingredients that are not in the creative inventory.",
-
   "jei.config.client.recipes": "Recipes",
   "jei.config.client.recipes.description": "Options for recipe pages and recipe lookup behavior.",
   "jei.config.client.recipes.showTagRecipesEnabled": "Show Tag Recipes",
   "jei.config.client.recipes.showTagRecipesEnabled.description": "Show recipe pages for tags, so recipes that accept a group of ingredients can show every matching ingredient.",
   "jei.config.client.recipes.showTagRecipesEnabled.value.true.description": "Show recipe pages for tags.",
   "jei.config.client.recipes.showTagRecipesEnabled.value.false.description": "Hide recipe pages for tags.",
-
   "jei.config.client.bookmarks": "Bookmarks",
   "jei.config.client.bookmarks.description": "Options for saving ingredients to the bookmark list.",
   "jei.config.client.bookmarkList.addBookmarksToFrontEnabled": "New Bookmark Placement",
@@ -278,7 +262,6 @@
   "jei.config.client.bookmarkList.dragToRearrangeBookmarksEnabled.description": "Allow bookmarks to be reordered by dragging them in the bookmark list.",
   "jei.config.client.bookmarkList.dragToRearrangeBookmarksEnabled.value.true.description": "Allow bookmarks to be reordered by dragging.",
   "jei.config.client.bookmarkList.dragToRearrangeBookmarksEnabled.value.false.description": "Keep bookmarks in place while dragging.",
-
   "jei.config.client.tooltips": "Tooltips",
   "jei.config.client.tooltips.description": "Options for extra information shown in tooltips.",
   "jei.config.client.bookmarkList.bookmarkTooltipPreview": "Show Bookmark Recipe Preview",
@@ -309,7 +292,6 @@
   "jei.config.client.recipes.enableRecipesGuiIngredientsSummary.description": "Show a quick summary of ingredients needed for a recipe when hovering over the recipe output.",
   "jei.config.client.recipes.enableRecipesGuiIngredientsSummary.value.true.description": "Show the ingredient summary on recipe outputs.",
   "jei.config.client.recipes.enableRecipesGuiIngredientsSummary.value.false.description": "Hide the ingredient summary on recipe outputs.",
-
   "jei.config.client.lookups": "Lookups",
   "jei.config.client.lookups.description": "Options for choosing which related recipes and uses JEI includes.",
   "jei.config.client.lookups.lookupFluidContentsEnabled": "Look Up Fluids Inside Items",
@@ -320,7 +302,6 @@
   "jei.config.client.lookups.lookupBlockTagsEnabled.description": "When looking up recipes for a block item, also include recipes that use matching block tags.",
   "jei.config.client.lookups.lookupBlockTagsEnabled.value.true.description": "Include recipes that use matching block tags.",
   "jei.config.client.lookups.lookupBlockTagsEnabled.value.false.description": "Only use item tags when looking up block items.",
-
   "jei.config.client.lookupHistory": "History",
   "jei.config.client.lookupHistory.description": "Options for the list of ingredients recently used for recipe and use lookups.",
   "jei.config.client.lookups.enabled": "Show Lookup History",
@@ -335,7 +316,6 @@
   "jei.config.client.lookups.displaySide.description": "Choose the side of the screen that shows recent lookups.",
   "jei.config.client.lookups.displaySide.left.description": "Show lookup history on the left side of the screen.",
   "jei.config.client.lookups.displaySide.right.description": "Show lookup history on the right side of the screen.",
-
   "jei.config.client.input": "Controls",
   "jei.config.client.input.description": "Keyboard, mouse, and scrolling options.",
   "jei.config.client.input.dragDelayInMilliseconds": "Mouse Drag Start Delay",
@@ -344,10 +324,8 @@
   "jei.config.client.input.smoothScrollRate.description": "How far JEI scrolls for each mouse-wheel step when smooth scrolling is enabled.",
   "jei.config.client.input.recipeSlotCyclingEnabled": "Recipe Slot Cycling",
   "jei.config.client.input.recipeSlotCyclingEnabled.description": "Automatically cycle through ingredients in recipe slots over time.",
-
   "jei.config.client.performance": "Performance",
   "jei.config.client.performance.description": "Options that trade speed for lower memory use.",
-
   "jei.config.client.advanced": "Advanced",
   "jei.config.client.advanced.description": "Options for troubleshooting and unusual cases.",
   "jei.config.client.advanced.catchRenderErrorsEnabled": "Prevent Ingredient Render Crashes",
@@ -356,7 +334,6 @@
   "jei.config.client.advanced.catchRenderErrorsEnabled.value.false.description": "Let ingredient drawing errors crash the game.",
   "jei.config.client.advanced.recipeSyncWarningEnabled": "Recipe Sync Warning",
   "jei.config.client.advanced.recipeSyncWarningEnabled.description": "Show a chat warning when the server doesn't provide synced recipes to JEI (e.g. vanilla servers, or servers without JEI installed).",
-
   "jei.config.client.sorting": "Sorting",
   "jei.config.client.sorting.description": "Options for ordering recipes and ingredients.",
   "jei.config.client.ingredientSorting": "Ingredient List Sorting",
@@ -392,7 +369,6 @@
   "jei.config.client.sorting.ingredientTypeSortOrder.description": "Choose the order that JEI uses for ingredient types.",
   "jei.config.client.sorting.ingredientTypeSortOrder.value": "%s (%s)",
   "jei.config.client.sorting.ingredientTypeSortOrder.value.description": "Ingredient type class: %s",
-
   "jei.config.client.search": "Search",
   "jei.config.client.search.description": "Options for what JEI checks when filtering the ingredient list.",
   "jei.config.client.search.modNameSearchMode": "Search Mod Names",
@@ -445,7 +421,6 @@
   "jei.config.client.search.searchIngredientAliases.description": "Let ingredient search match extra names added by mods and plugins.",
   "jei.config.client.search.searchIngredientAliases.value.true.description": "Include extra ingredient names.",
   "jei.config.client.search.searchIngredientAliases.value.false.description": "Ignore extra ingredient names.",
-
   "jei.config.client.lists": "Lists",
   "jei.config.client.lists.description": "Options shared by the ingredient and bookmark lists.",
   "jei.config.client.lists.drawBackground": "Background Style",
@@ -462,7 +437,6 @@
   "jei.config.client.lists.navigationVisibility.auto_hide.description": "Show navigation controls and recipe scrollbars only when their contents overflow.",
   "jei.config.client.lists.navigationVisibility.disabled": "Hide",
   "jei.config.client.lists.navigationVisibility.disabled.description": "Hide navigation controls and recipe scrollbars.",
-
   "jei.config.client.ingredientList": "Ingredient List",
   "jei.config.client.ingredientList.description": "Options for the ingredient list shown on the right side of the screen.",
   "jei.config.client.ingredientList.maxRows": "Maximum Ingredient List Rows",
@@ -504,13 +478,10 @@
   "jei.config.value.Alignment.BOTTOM_LEFT.name": "Bottom Left",
   "jei.config.value.Alignment.BOTTOM_CENTER.name": "Bottom Center",
   "jei.config.value.Alignment.BOTTOM_RIGHT.name": "Bottom Right",
-
-
   "jei.config.modIdFormat.modName": "Mod Names",
   "jei.config.modIdFormat.modName.description": "Options for showing mod names in item tooltips.",
   "jei.config.modIdFormat.modName.modNameFormat": "Mod Name Tooltip Style",
   "jei.config.modIdFormat.modName.modNameFormat.description": "Choose how mod names appear in item tooltips. Remove all styles to hide mod names.",
-
   "jei.config.debug.debug": "Debug",
   "jei.config.debug.debug.description": "Options for testing and debugging JEI.",
   "jei.config.debug.debug.debugIngredientsEnabled": "Debug Ingredients",
@@ -533,20 +504,14 @@
   "jei.config.debug.debug.logSuffixTreeStats.description": "Write search performance information to the log.",
   "jei.config.debug.debug.logSuffixTreeStats.value.true.description": "Write search performance information to the log.",
   "jei.config.debug.debug.logSuffixTreeStats.value.false.description": "Do not write search performance information to the log.",
-
   "jei.config.colors.colors": "Colors",
   "jei.config.colors.colors.description": "Options for color-name search.",
   "jei.config.colors.colors.searchColors": "Color Names for Search",
   "jei.config.colors.colors.searchColors.description": "Choose the color names JEI can match when color search is enabled.",
-  "_comment": "GUI",
   "gui.jei.search": "Ingredient Filter",
-
-  "_comment": "Hide Ingredients Mode",
   "gui.jei.editMode.description": "JEI Hide Ingredients Mode:",
   "gui.jei.editMode.description.hide": "Press \"%s\" to hide.",
   "gui.jei.editMode.description.hide.wild": "Press \"%s\" to hide by wildcard.",
-
-  "_comment": "Recipe Categories",
   "gui.jei.category.craftingTable": "Crafting",
   "gui.jei.category.stoneCutter": "Stonecutting",
   "gui.jei.category.smelting": "Smelting",
@@ -569,8 +534,6 @@
   "gui.jei.category.tagInformation.fluid": "Fluid Tags",
   "gui.jei.category.tagInformation.item": "Item Tags",
   "gui.jei.category.recipe.crashed": "This recipe crashed. Please see the client logs for details.",
-
-  "_comment": "Messages",
   "jei.message.mezzConfigGui": "Install the \"MezzConfig GUI\" mod to access the in-game config",
   "jei.message.config.folder": "Or click here to open the JEI config folder instead",
   "jei.message.copy.recipe.id.success": "The following recipe ID was copied to the clipboard: %s",
@@ -579,8 +542,6 @@
   "jei.message.server.recipe.sync.vanilla": "This is a vanilla server. JEI is showing default recipes from your client, which may be different if the server uses datapacks. Install Forge, NeoForge, or Fabric on the server, along with JEI, to show the server's recipes correctly.",
   "jei.message.server.recipe.sync.unavailable": "This %s server does not provide recipes to JEI. JEI is showing default recipes from your client, which may be different on the server.",
   "jei.message.server.recipe.sync.jei.missing": "This %s server does not have JEI installed. JEI is showing default recipes from your client, which may be different on the server. Install JEI on the server to show the server's recipes correctly.",
-
-  "_comment": "Key Names",
   "jei.key.combo.shift": "SHIFT + %s",
   "jei.key.combo.control": "CTRL + %s",
   "jei.key.combo.command": "CMD + %s",
@@ -595,8 +556,6 @@
   "jei.key.shift": "SHIFT",
   "jei.key.mouse.left": "CLICK",
   "jei.key.mouse.right": "RIGHT-CLICK",
-
-  "_comment": "Debug (for a debug mode, do not need translation)",
   "description.jei.wooden.door.1": "Wooden doors allow you to block monsters from entering your building.\\nTesting sentences.",
   "description.jei.wooden.door.2": "Clicking on a door changes its state from open to closed and vice versa.",
   "description.jei.wooden.door.3": "Wooden doors can be opened/closed via redstone circuits.",
@@ -605,7 +564,6 @@
   "description.jei.debug.formatting.3": "%s nested",
   "jei.alias.panda.spawn.egg": "endangered",
   "jei.alias.villager.spawn.egg": "HMMM",
-
   "jei.config.title": "%MODNAME Config",
   "jei.config.valid": "Valid",
   "jei.config.mode": "Mode",
@@ -696,5 +654,14 @@
   "jei.config.client.ingredientList.compactInventoryEffects": "Compact Inventory Effects When Needed",
   "jei.config.client.ingredientList.compactInventoryEffects.description": "Use compact status effect icons when the full bars would overlap JEI. Disable to let JEI move around the full bars instead.",
   "jei.config.client.ingredientList.compactInventoryEffects.value.true.description": "Compact status effects only when they overlap JEI.",
-  "jei.config.client.ingredientList.compactInventoryEffects.value.false.description": "Let Minecraft choose the status effect bar size."
+  "jei.config.client.ingredientList.compactInventoryEffects.value.false.description": "Let Minecraft choose the status effect bar size.",
+  "jei.tooltip.debug.title": "JEI Debug:",
+  "jei.tooltip.debug.type": "• type: %s",
+  "jei.tooltip.debug.hasSubtypes": "• has subtypes: %s",
+  "jei.tooltip.debug.uid": "• uid: %s",
+  "jei.tooltip.debug.json": "• json: %s",
+  "jei.tooltip.debug.jsonCrashed": "• json crashed: %s",
+  "jei.tooltip.debug.extraInfo": "• extra info: %s",
+  "gui.jei.recipes": "Recipes",
+  "jei.key.error": "Error"
 }

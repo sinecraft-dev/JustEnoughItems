@@ -41,7 +41,7 @@ public class JeiMultiKeyMapping implements IJeiKeyMappingWithExtraModifiers {
 			.orElseGet(() -> this.mappings.stream()
 				.map(IJeiKeyMapping::getTranslatedKeyMessage)
 				.findFirst()
-				.orElseGet(() -> Component.literal("error"))
+				.orElseGet(() -> Component.translatable("jei.key.error"))
 			);
 	}
 }
