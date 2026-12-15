@@ -1,5 +1,5 @@
 {
-  "_comment": "Debug (for a debug mode, do not need translation)",
+  "_comment": "Config",
   "jei.tooltip.config": "JEI配置",
   "jei.tooltip.config.open.quick": "点击打开JEI快捷配置菜单。",
   "jei.tooltip.config.open.full": "再次点击打开配置界面。",
@@ -192,8 +192,6 @@
   "key.jei.copy.recipe.id": "复制配方ID到剪贴板",
   "key.jei.copy.recipe.id.description": "将当前配方ID复制到剪贴板。",
   "key.jei.copy.recipe.id.context": "已打开界面时",
-
-  "_comment": "Config",
   "jei.config": "JEI配置",
   "jei.config.client.ingredientList.overlaysEnabled": "显示JEI叠加层",
   "jei.config.client.ingredientList.overlaysEnabled.description": "显示或隐藏原料和书签叠加层。此偏好设置会在多次游戏启动之间保留。",
@@ -352,6 +350,8 @@
   "jei.config.client.ingredientList.verticalAlignment.description": "原料列表在可用区域内的垂直对齐方式。",
   "jei.config.client.ingredientList.layoutMode": "布局模式",
   "jei.config.client.ingredientList.layoutMode.description": "选择原料列表如何使用可用的屏幕空间。",
+  "jei.config.client.ingredientList.ignoredIngredientComponents": "忽略的原料数据组件",
+  "jei.config.client.ingredientList.ignoredIngredientComponents.description": "后备子类型解释器忽略的物品数据组件 ID。没有物品专用解释器的物品会使用该后备解释器。",
   "jei.config.client.bookmarkList": "书签列表",
   "jei.config.client.bookmarkList.description": "已保存的书签以及屏幕左侧书签列表的选项。",
   "jei.config.client.bookmarkList.maxRows": "书签列表最大行数",
@@ -651,5 +651,14 @@
   "jei.key.modifier.shift": "SHIFT",
   "jei.key.modifier.control": "CTRL",
   "jei.key.modifier.command": "CMD",
-  "jei.key.modifier.alt": "ALT"
+  "jei.key.modifier.alt": "ALT",
+  "jei.tooltip.debug.title": "JEI调试：",
+  "jei.tooltip.debug.type": "• 类型：%s",
+  "jei.tooltip.debug.hasSubtypes": "• 是否有子类型：%s",
+  "jei.tooltip.debug.uid": "• UID：%s",
+  "jei.tooltip.debug.json": "• JSON：%s",
+  "jei.tooltip.debug.jsonCrashed": "• JSON 崩溃：%s",
+  "jei.tooltip.debug.extraInfo": "• 额外信息：%s",
+  "gui.jei.recipes": "配方",
+  "jei.key.error": "错误"
 }
