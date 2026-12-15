@@ -297,23 +297,23 @@ public class JeiTooltip implements ITooltipBuilder {
 
 		add(Component.empty());
 		add(
-			Component.literal("JEI Debug:")
+			Component.translatable("jei.tooltip.debug.title")
 				.withStyle(ChatFormatting.DARK_GRAY)
 		);
 		add(
-			Component.literal("• type: " + ingredientHelper.getIngredientType().getUid())
+			Component.translatable("jei.tooltip.debug.type", ingredientHelper.getIngredientType().getUid())
 				.withStyle(ChatFormatting.DARK_GRAY)
 		);
 		add(
-			Component.literal("• has subtypes: " + ingredientHelper.hasSubtypes(ingredient))
+			Component.translatable("jei.tooltip.debug.hasSubtypes", ingredientHelper.hasSubtypes(ingredient))
 				.withStyle(ChatFormatting.DARK_GRAY)
 		);
 		add(
-			Component.literal("• uid: " + ingredientHelper.getUniqueId(ingredient, UidContext.Ingredient))
+			Component.translatable("jei.tooltip.debug.uid", ingredientHelper.getUniqueId(ingredient, UidContext.Ingredient))
 				.withStyle(ChatFormatting.DARK_GRAY)
 		);
 		add(
-			Component.literal("• extra info: " + ingredientHelper.getErrorInfo(ingredient))
+			Component.translatable("jei.tooltip.debug.extraInfo", ingredientHelper.getErrorInfo(ingredient))
 				.withStyle(ChatFormatting.DARK_GRAY)
 		);
 		add(Component.empty());

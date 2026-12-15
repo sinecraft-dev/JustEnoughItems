@@ -148,7 +148,7 @@ public class RecipesGui extends Screen implements IRecipesGui, IRecipeFocusSourc
 		FocusUtil focusUtil,
 		IngredientListOverlay ingredientListOverlay
 	) {
-		super(Component.literal("Recipes"));
+		super(Component.translatable("gui.jei.recipes"));
 		this.bookmarks = bookmarks;
 		this.ingredientManager = ingredientManager;
 		this.recipeTransferService = recipeTransferService;
