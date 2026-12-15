@@ -277,19 +277,19 @@ public class JeiTooltip implements ITooltipBuilder {
 
 		add(Component.empty());
 		add(
-			Component.literal("JEI Debug:")
+			Component.translatable("jei.tooltip.debug.title")
 				.withStyle(ChatFormatting.DARK_GRAY)
 		);
 		add(
-			Component.literal("• type: " + ingredientHelper.getIngredientType().getUid())
+			Component.translatable("jei.tooltip.debug.type", ingredientHelper.getIngredientType().getUid())
 				.withStyle(ChatFormatting.DARK_GRAY)
 		);
 		add(
-			Component.literal("• has subtypes: " + Boolean.toString(ingredientHelper.hasSubtypes(ingredient)))
+			Component.translatable("jei.tooltip.debug.hasSubtypes", Boolean.toString(ingredientHelper.hasSubtypes(ingredient)))
 				.withStyle(ChatFormatting.DARK_GRAY)
 		);
 		add(
-			Component.literal("• uid: " + ingredientHelper.getUid(ingredient, UidContext.Ingredient))
+			Component.translatable("jei.tooltip.debug.uid", ingredientHelper.getUid(ingredient, UidContext.Ingredient))
 				.withStyle(ChatFormatting.DARK_GRAY)
 		);
 		try {
@@ -304,17 +304,17 @@ public class JeiTooltip implements ITooltipBuilder {
 					DataResult.Error::message
 				);
 			add(
-				Component.literal("• json: " + jsonResult)
+				Component.translatable("jei.tooltip.debug.json", jsonResult)
 					.withStyle(ChatFormatting.DARK_GRAY)
 			);
 		} catch (RuntimeException e) {
 			add(
-				Component.literal("• json crashed: " + e.getMessage())
+				Component.translatable("jei.tooltip.debug.jsonCrashed", String.valueOf(e.getMessage()))
 					.withStyle(ChatFormatting.DARK_RED)
 			);
 		}
 		add(
-			Component.literal("• extra info: " + ingredientHelper.getErrorInfo(ingredient))
+			Component.translatable("jei.tooltip.debug.extraInfo", ingredientHelper.getErrorInfo(ingredient))
 				.withStyle(ChatFormatting.DARK_GRAY)
 		);
 		add(Component.empty());

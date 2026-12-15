@@ -1,5 +1,5 @@
 {
-  "_comment": "Debug (for a debug mode, do not need translation)",
+  "_comment": "Config",
   "jei.tooltip.config": "JEI Config",
   "jei.tooltip.config.open.quick": "Click for the JEI Quick Config Menu.",
   "jei.tooltip.config.open.full": "Click again to open the config screen.",
@@ -192,8 +192,6 @@
   "key.jei.copy.recipe.id": "Copy Recipe ID to Clipboard",
   "key.jei.copy.recipe.id.description": "Copy the current recipe ID to the clipboard.",
   "key.jei.copy.recipe.id.context": "a GUI is open",
-
-  "_comment": "Config",
   "jei.config": "JEI Config",
   "jei.config.client.ingredientList.overlaysEnabled": "Show JEI Overlays",
   "jei.config.client.ingredientList.overlaysEnabled.description": "Show or hide the ingredient and bookmark overlays. This preference is saved across game launches.",
@@ -649,5 +647,14 @@
   "jei.key.modifier.shift": "SHIFT",
   "jei.key.modifier.control": "CTRL",
   "jei.key.modifier.command": "CMD",
-  "jei.key.modifier.alt": "ALT"
+  "jei.key.modifier.alt": "ALT",
+  "jei.tooltip.debug.title": "JEI Debug:",
+  "jei.tooltip.debug.type": "• type: %s",
+  "jei.tooltip.debug.hasSubtypes": "• has subtypes: %s",
+  "jei.tooltip.debug.uid": "• uid: %s",
+  "jei.tooltip.debug.json": "• json: %s",
+  "jei.tooltip.debug.jsonCrashed": "• json crashed: %s",
+  "jei.tooltip.debug.extraInfo": "• extra info: %s",
+  "gui.jei.recipes": "Recipes",
+  "jei.key.error": "Error"
 }
